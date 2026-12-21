@@ -21,12 +21,12 @@
 
 1. **Halaman Landing Page (`index.php`)**
 
-   [screenshots/landing.png]
+<img src="screenshots/landing.png" alt="Landing Page" width="100%">
 
 2. **Halaman Peta Interaktif (`peta.php`)**
 
-   [screenshots/peta.png]
+<img src="screenshots/peta.png" alt="Peta Interaktif" width="100%">
 
 3. **Halaman Tabel Database (`tabel.php`)**
 
-   [screenshots/tabel.png]
+<img src="screenshots/tabel.png" alt="Tabel Database" width="100%">
