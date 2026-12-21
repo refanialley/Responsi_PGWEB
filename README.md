@@ -18,11 +18,15 @@
 - **Data Lokasi Pengungsian & Titik Kumpul:** Data koordinat titik barak pengungsian, titik kumpul, dan posko BPBD di 5 kabupaten/kota DIY (OpenStreetMap / Google Maps / BPBD DIY).
 
 ## 4. Tangkapan Layar Komponen Penting Produk
-> *(Ganti bagian ini dengan screenshot proyekmu setelah dijalankan di localhost)*
 
 1. **Halaman Landing Page (`index.php`)**
-   `![Landing Page](screenshots/landing_page.png)`
+
+   [screenshots/landing.png]
+
 2. **Halaman Peta Interaktif (`peta.php`)**
-   `![Peta Interaktif](screenshots/peta_webgis.png)`
+
+   [screenshots/peta.png]
+
 3. **Halaman Tabel Database (`tabel.php`)**
-   `![Tabel Database](screenshots/tabel_database.png)`
+
+   [screenshots/tabel.png]
